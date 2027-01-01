@@ -1,16 +1,16 @@
 {
  "app": "Threat brief",
- "updated": "2027-01-01T07:15:37Z",
+ "updated": "2027-01-01T09:15:07Z",
  "counts": {
-  "items": 470,
+  "items": 472,
   "kev": 1874,
   "cves": 26073,
   "cvesml": 16074
  },
  "files": {
   "items": {
-   "sha256": "79834916a36cc34c0c86d9c8869abdf40d46c3fd0d357e13e412f1de2a548965",
-   "size": 818204
+   "sha256": "11697c0df22f921d6a57b9e1f25d365ad834621a048859eec1d4623f9ba146e0",
+   "size": 821948
   },
   "kev": {
    "sha256": "2fb726844fba4cdfaec09198e4a215ab560109fd64ef469da854203ce2bc18e6",
