@@ -1,7 +1,23 @@
 {
  "app": "Threat brief",
- "updated": "2027-01-02T10:15:20Z",
+ "updated": "2027-01-02T10:43:51Z",
  "counts": {
+  "translated": {
+   "zh": 50,
+   "hi": 50,
+   "es": 50,
+   "ar": 50,
+   "fr": 50,
+   "pt": 50,
+   "id": 50,
+   "sw": 50,
+   "de": 50,
+   "it": 50,
+   "ko": 50,
+   "nl": 50,
+   "ru": 50,
+   "ja": 50
+  },
   "items": 525,
   "kev": 1874,
   "cves": 26073,
@@ -27,6 +43,62 @@
   "index": {
    "sha256": "0b744984d5d58fbf907b3279c352f6bdec19f4d59998835c9a94d6771b0b5a2f",
    "size": 20834
+  },
+  "items_zh": {
+   "sha256": "3586830a6286ba640b59562619492f7f6154ff8cf487527c4d9d915f65d4a4fb",
+   "size": 57093
+  },
+  "items_hi": {
+   "sha256": "51700c6f44c074d2369846212585731baa2a2759e3676d63efd7762b3b327650",
+   "size": 140753
+  },
+  "items_es": {
+   "sha256": "6c551a8f50774823658f4f702d66304ddf0f41141e7c691919468791360dfdfb",
+   "size": 70658
+  },
+  "items_ar": {
+   "sha256": "b703862bbfa8bbc955f6d92899dad9006595757bc00c4584ef2009ce8da2c858",
+   "size": 91155
+  },
+  "items_fr": {
+   "sha256": "65f128fba5bd69c752c9d7a28715b3456b227dd6875a5d92ebd641173a310ea2",
+   "size": 77170
+  },
+  "items_pt": {
+   "sha256": "a538e5962566d0360aea937058e9b46b507ea7b2ac3767dca2fbf2917d54ba40",
+   "size": 69025
+  },
+  "items_id": {
+   "sha256": "122cf1477e67c8ba098f20112580b90c24f6f496176cac72309af026f5b27fc3",
+   "size": 65899
+  },
+  "items_sw": {
+   "sha256": "11d44325233180329b278b2d737befea0f607efa5f0f28396f8d14f2c3e0b94f",
+   "size": 69154
+  },
+  "items_de": {
+   "sha256": "9b3bb4344bf27f41821f405013f71e12eaab3bdf9385c8d3b80a807037c81723",
+   "size": 70412
+  },
+  "items_it": {
+   "sha256": "fe5f175fcd8c317a628f581415210292fdc5db56d1690082381b391766e65c5b",
+   "size": 71426
+  },
+  "items_ko": {
+   "sha256": "5c02af5f637b99087bc29beeb393da9d5c4200a5d8c68717238b9d7ae1a2630c",
+   "size": 73580
+  },
+  "items_nl": {
+   "sha256": "5edde5f4e4f7621859e9285b147007cd924ee974eac9e3f9c0d81a3117b73969",
+   "size": 67758
+  },
+  "items_ru": {
+   "sha256": "4196c2efb805e59ada9dc1ce35ab432996763610871fa0ec921c7290cb06c4ef",
+   "size": 111680
+  },
+  "items_ja": {
+   "sha256": "2cdadbed78fc89e6c1ac8e29212d68a70cc3222e8a0afd0d6d71062a78c0751d",
+   "size": 85723
   }
  }
 }
