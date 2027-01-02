@@ -1,22 +1,22 @@
 {
  "app": "Threat brief",
- "updated": "2027-01-02T11:21:07Z",
+ "updated": "2027-01-02T11:32:05Z",
  "counts": {
   "translated": {
-   "zh": 103,
-   "hi": 103,
-   "es": 103,
-   "ar": 103,
-   "fr": 103,
-   "pt": 103,
-   "id": 103,
-   "sw": 103,
-   "de": 103,
-   "it": 103,
-   "ko": 103,
-   "nl": 103,
-   "ru": 103,
-   "ja": 103
+   "zh": 278,
+   "hi": 278,
+   "es": 278,
+   "ar": 278,
+   "fr": 278,
+   "pt": 278,
+   "id": 278,
+   "sw": 278,
+   "de": 278,
+   "it": 278,
+   "ko": 278,
+   "nl": 278,
+   "ru": 278,
+   "ja": 278
   },
   "items": 526,
   "kev": 1874,
@@ -45,60 +45,60 @@
    "size": 20834
   },
   "items_zh": {
-   "sha256": "d0f472ebced28a9edfcf4fb4e5c9b4790e9da3aaca3fe0fa2f3fbc0b4cb24cf7",
-   "size": 121210
+   "sha256": "e84ff728154c9f20ea1dc0d52a92e727470f839fa0be9900df187d284bb5564c",
+   "size": 339569
   },
   "items_hi": {
-   "sha256": "e68afff05f1539beb711a3026b128b1e707c6d14a8539fd4ae19f0a3e2a804d2",
-   "size": 296022
+   "sha256": "e111be05b06534beb9e932e16f742cdabcd584df386622fc08f020c9bc814900",
+   "size": 791472
   },
   "items_es": {
-   "sha256": "deab6f370c600f20a6cd34bd832e8c48b47991fe4f8862ac0aff37ff6679ca6f",
-   "size": 149084
+   "sha256": "7f273b169a438708683f892ece39d79a882b558be85e9917d8dcb0e4debe9955",
+   "size": 409524
   },
   "items_ar": {
-   "sha256": "73c81a63c63992df2bb7b2094bd66463c28a3da287f06a3598d16ca778e6edc3",
-   "size": 193149
+   "sha256": "4b53dd1841f7adedc4ef5ddef01c9c22dfaaafefd86b062ab291bd93805d5796",
+   "size": 524673
   },
   "items_fr": {
-   "sha256": "d0f5269f59146408e414e9fe9a3f7285f6edcc31c2057d89dc41238dcad3091e",
-   "size": 163140
+   "sha256": "0a3f11562f9231d1bc0ee44e7a604413182afb1991b06f4b51ac4a179d3a86a8",
+   "size": 446183
   },
   "items_pt": {
-   "sha256": "cc7152d089d950ddcc25465850359e0790864fada2cb72796e3b066726767497",
-   "size": 144188
+   "sha256": "3807e376aad5ce3f04e2e212cad1a3c54375388095eb96165145c9f939698382",
+   "size": 393993
   },
   "items_id": {
-   "sha256": "ca05a3f4d6da2aea2f6d26238225f2d81ba11c2e3bacc9bc22a4387c648ef3bd",
-   "size": 139493
+   "sha256": "33566de0ee9624b154509994e6ebb3f85fc0cdf481060c50a58165df40782d67",
+   "size": 378965
   },
   "items_sw": {
-   "sha256": "b468a4326e5275c8779ddb5cdd64e36b221081cd96b6d2c3fbc408e5d0719cbe",
-   "size": 146796
+   "sha256": "fe76f497709daed3e229bef4c9430ce36e8421cd0e79d51248629d186f2032e2",
+   "size": 403417
   },
   "items_de": {
-   "sha256": "4fdb28318e6d4de83ed86e9c26991c23ef4e36b98d71e42ad217a12a2985b9d9",
-   "size": 148020
+   "sha256": "70c024de7e4c606061bc0f5e71e232e57d1387300919810ecb34d96ba9b62d52",
+   "size": 403621
   },
   "items_it": {
-   "sha256": "4339c9bea672fcd67d00177846d9c8e1c816741d5ff2f135312a0c115f4ede54",
-   "size": 150206
+   "sha256": "506baeb7ed323cf60fe711f637c6037bfc8fee2886ac4bfac76b39cba9c5b112",
+   "size": 409986
   },
   "items_ko": {
-   "sha256": "b5af8ebfaa94f886f6d1c43148307aab7ca1def870ed69c4c64ee6529c805085",
-   "size": 153580
+   "sha256": "af2d03a014a27ddbe3f387ab216eef4c15bd5fca3c96fa276819f7497f1088ed",
+   "size": 416304
   },
   "items_nl": {
-   "sha256": "c4dfb1a58e85b6d15e6edcaf9135d48b19a76f72fce7883f75cccef048dc04ea",
-   "size": 142327
+   "sha256": "0e0908fd4fb52f1af479f09e59bb37a3e8af78c88488f70840d6ef325ab29916",
+   "size": 389969
   },
   "items_ru": {
-   "sha256": "e2a190f5de6543906e86324e4bd4fb3ca57a373875002c52a72a082f79ec425d",
-   "size": 235087
+   "sha256": "15d7b03ac2fd3952e6f5ba3ab0a81e909b53c49896d95d5c8a27655db20d59b5",
+   "size": 634495
   },
   "items_ja": {
-   "sha256": "1101bfc9ae64cc6a3cd658f5dc50505cdca441f9c05b1eb664ca784f086dbd84",
-   "size": 179606
+   "sha256": "0a44244e55b0aeb6627b343b3d86ab7814d224bceb8206dbe9cdaa3e05bcc26d",
+   "size": 482913
   }
  }
 }
