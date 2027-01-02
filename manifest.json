@@ -1,22 +1,22 @@
 {
  "app": "Threat brief",
- "updated": "2027-01-02T17:26:29Z",
+ "updated": "2027-01-02T18:19:31Z",
  "counts": {
   "translated": {
-   "zh": 530,
-   "hi": 530,
-   "es": 530,
-   "ar": 530,
-   "fr": 530,
-   "pt": 530,
-   "id": 530,
-   "sw": 530,
-   "de": 530,
-   "it": 530,
-   "ko": 530,
-   "nl": 530,
-   "ru": 530,
-   "ja": 530
+   "zh": 532,
+   "hi": 532,
+   "es": 532,
+   "ar": 532,
+   "fr": 532,
+   "pt": 532,
+   "id": 532,
+   "sw": 532,
+   "de": 532,
+   "it": 532,
+   "ko": 532,
+   "nl": 532,
+   "ru": 532,
+   "ja": 532
   },
   "vendorTranslated": {
    "zh": {
@@ -76,15 +76,15 @@
     "cvesml": 12
    }
   },
-  "items": 530,
+  "items": 532,
   "kev": 1874,
   "cves": 26073,
   "cvesml": 16074
  },
  "files": {
   "items": {
-   "sha256": "3db17e51ffb6997660938931c403c63a502c443f750c7c11c1c1d2634d4e12f8",
-   "size": 925192
+   "sha256": "a132c3f7f9271f92b5cc22e31c6122b80d3fdb7c73d1892a7cbd6a77a4a8ef9d",
+   "size": 928616
   },
   "kev": {
    "sha256": "2fb726844fba4cdfaec09198e4a215ab560109fd64ef469da854203ce2bc18e6",
@@ -103,60 +103,60 @@
    "size": 20834
   },
   "items_zh": {
-   "sha256": "277fe4fb113a04e412c6cfce37cb45e7e5f8292194fbc6b4038f12ccaa22e08e",
-   "size": 705453
+   "sha256": "69c11e4d3a6b1afe2dbd4a47479f5cc0fb53c37d16891a1f29069575dce9c8f2",
+   "size": 707934
   },
   "items_hi": {
-   "sha256": "18e00b36d96b5d1f88ac5d979bb4ce13bac0d83b6ceef30b2eab10ec199115fd",
-   "size": 1591020
+   "sha256": "7bcca67df100b9aca02fb01f3d80b71b82bbe91a26259c396a5d3ff9bdf6ff6c",
+   "size": 1597262
   },
   "items_es": {
-   "sha256": "d736a88ef8f6bed38a28a4cb44f5df58a5fe935fe18f63ce3b441f4c1c3073c9",
-   "size": 835089
+   "sha256": "15c9cf53e8cd009396407e095326b85612808590051482f268fb0e6f52380f10",
+   "size": 838165
   },
   "items_ar": {
-   "sha256": "187afb5ed6161e0501aa8bdc7d3161022e0fe6b9d7bca802d380a2f20c841a85",
-   "size": 1069834
+   "sha256": "64c51c703b5d5c3022d78f2194123d0de990f75f9d042a49cf990fdc2b6ec392",
+   "size": 1073747
   },
   "items_fr": {
-   "sha256": "85fc8d9835ec6c7fc6d0856ba1b453beaeb8bd1d86fc5bee106a5c942c2b0f85",
-   "size": 907855
+   "sha256": "26a3965cb7c8f026c286175bfb45eaa1fe202ead16e52928c3189e7f134f775e",
+   "size": 911014
   },
   "items_pt": {
-   "sha256": "c0d0be465898fab0dc427c4759a585e8e6fa93dccfc5227fcd76a83a5a5fe49a",
-   "size": 804746
+   "sha256": "c07d25cb6143bfbee0a0c3e9e5f13bb5752dab3be2c43819dd058a6b66430131",
+   "size": 807561
   },
   "items_id": {
-   "sha256": "afa9f1d0ce173e9be489a554b9e59a022b9cb6228518c3b0492e65a6c49d3fe3",
-   "size": 768679
+   "sha256": "1dc4aee0eb09d684c801598ba0c3b52ed5675b68174614663fc0bf7a2ebaaf29",
+   "size": 771439
   },
   "items_sw": {
-   "sha256": "5165b14b24513ed48f724d2ac4f8e022c48c2d70d6c443483d7ce8d50a969fff",
-   "size": 823981
+   "sha256": "2473c2584d0235df0f8a2abe46f60e5c1c28cf90974b1f2c14b480854970e98b",
+   "size": 826967
   },
   "items_de": {
-   "sha256": "2f2580376a861a5652c28367822c0ab366ca8851db152896c27822395d8372ce",
-   "size": 824210
+   "sha256": "78be05b2b5ff0719a2cfe5b40ea2751b9c0fd329c75e63b8329e06199304d720",
+   "size": 827214
   },
   "items_it": {
-   "sha256": "cc4d676025dd2670e4f719311c12693f59d589a42d8b1ec9ce3d672e1861c334",
-   "size": 834072
+   "sha256": "c9d57c838ea01f5c66d61d8d93ef4995eaf942cc6c8bb2491e5182b5e30dcec8",
+   "size": 837068
   },
   "items_ko": {
-   "sha256": "f117f6ddcf2c89d136d45f11b98bf09424fdce2aff719e26537dfdf474cb3ab8",
-   "size": 835988
+   "sha256": "c7ee94990d546969dae74721651fb8752466f12b5d0558885ad53a2342a8b1af",
+   "size": 839268
   },
   "items_nl": {
-   "sha256": "8164ad76fe95783f20755acfcd314598469d165bb2c9a71965244d40f75103fc",
-   "size": 791687
+   "sha256": "a160d50c0175060f00e1915c979bc28583c201e9240ef0ac46eb82516543ebc9",
+   "size": 794614
   },
   "items_ru": {
-   "sha256": "72c2464267229cd9bfa6fb6716341c5414de3baecb4873cef8ce4400542d78eb",
-   "size": 1285673
+   "sha256": "a93cdb62b95e39c0fc3cc46f723a9764e65f400f409df94078c7f06a456c127f",
+   "size": 1290588
   },
   "items_ja": {
-   "sha256": "cb38cff0ca6e10773c64b051ca41ae233a27e32e58e107a22f688a475023d59d",
-   "size": 963105
+   "sha256": "dee2b5591ea767094c08ce613c7ce452553406e0d12fb7d3c77012b233241a0b",
+   "size": 966678
   },
   "cves_zh": {
    "sha256": "8d8c0071b32ac007c2f42943fdc494764a08d7e3d4ecfaab3e4070017c3950e2",
