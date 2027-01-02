@@ -1,10 +1,10 @@
 {
  "app": "Threat brief",
- "updated": "2027-01-02T14:38:31Z",
+ "updated": "2027-01-02T15:10:32Z",
  "counts": {
   "translated": {
    "zh": 435,
-   "hi": 378,
+   "hi": 459,
    "es": 428,
    "ar": 378,
    "fr": 428,
@@ -14,9 +14,9 @@
    "de": 410,
    "it": 453,
    "ko": 378,
-   "nl": 278,
-   "ru": 278,
-   "ja": 278
+   "nl": 526,
+   "ru": 526,
+   "ja": 526
   },
   "items": 526,
   "kev": 1874,
@@ -49,8 +49,8 @@
    "size": 565366
   },
   "items_hi": {
-   "sha256": "9af39d2eaf915e3cd73c1ce0719c21ce25b4135f5eb0296df7ef6ecd9ba2e8c9",
-   "size": 1116658
+   "sha256": "0be8f4ed1fa6087589ccc1af9f8ee0fcc2682a38c7bb554e60e73b9dad5c650f",
+   "size": 1365550
   },
   "items_es": {
    "sha256": "1133bc3fd908fcba514e22a0ef33cf824695f962a510785f0285f1c239e22f2e",
@@ -89,16 +89,16 @@
    "size": 573654
   },
   "items_nl": {
-   "sha256": "0e0908fd4fb52f1af479f09e59bb37a3e8af78c88488f70840d6ef325ab29916",
-   "size": 389969
+   "sha256": "7dd8fddb252462b01c767f59e6a6520c25f7993a1399d7ca8592eac3344b02c7",
+   "size": 785535
   },
   "items_ru": {
-   "sha256": "15d7b03ac2fd3952e6f5ba3ab0a81e909b53c49896d95d5c8a27655db20d59b5",
-   "size": 634495
+   "sha256": "d39ef5bb7be8a223d1c6d9a3d8e3aae73c5da32a670656c09efd7ac268d2dff6",
+   "size": 1275765
   },
   "items_ja": {
-   "sha256": "0a44244e55b0aeb6627b343b3d86ab7814d224bceb8206dbe9cdaa3e05bcc26d",
-   "size": 482913
+   "sha256": "111cb79278f52c425c016f24e4ed7653cc03cc232cf48412492f5277af09262e",
+   "size": 955363
   }
  }
 }
