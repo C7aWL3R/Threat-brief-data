@@ -1,6 +1,6 @@
 {
  "app": "Threat brief",
- "updated": "2027-01-02T17:18:30Z",
+ "updated": "2027-01-02T17:26:29Z",
  "counts": {
   "translated": {
    "zh": 530,
@@ -17,6 +17,64 @@
    "nl": 530,
    "ru": 530,
    "ja": 530
+  },
+  "vendorTranslated": {
+   "zh": {
+    "cves": 13,
+    "cvesml": 12
+   },
+   "hi": {
+    "cves": 13,
+    "cvesml": 12
+   },
+   "es": {
+    "cves": 13,
+    "cvesml": 12
+   },
+   "ar": {
+    "cves": 13,
+    "cvesml": 12
+   },
+   "fr": {
+    "cves": 13,
+    "cvesml": 12
+   },
+   "pt": {
+    "cves": 13,
+    "cvesml": 12
+   },
+   "id": {
+    "cves": 13,
+    "cvesml": 12
+   },
+   "sw": {
+    "cves": 13,
+    "cvesml": 12
+   },
+   "de": {
+    "cves": 13,
+    "cvesml": 12
+   },
+   "it": {
+    "cves": 13,
+    "cvesml": 12
+   },
+   "ko": {
+    "cves": 13,
+    "cvesml": 12
+   },
+   "nl": {
+    "cves": 13,
+    "cvesml": 12
+   },
+   "ru": {
+    "cves": 13,
+    "cvesml": 12
+   },
+   "ja": {
+    "cves": 13,
+    "cvesml": 12
+   }
   },
   "items": 530,
   "kev": 1874,
@@ -99,6 +157,118 @@
   "items_ja": {
    "sha256": "cb38cff0ca6e10773c64b051ca41ae233a27e32e58e107a22f688a475023d59d",
    "size": 963105
+  },
+  "cves_zh": {
+   "sha256": "8d8c0071b32ac007c2f42943fdc494764a08d7e3d4ecfaab3e4070017c3950e2",
+   "size": 4476
+  },
+  "cvesml_zh": {
+   "sha256": "4c5505bed77113935f965fa42cf32f2ebb3051821aae8e3b1165af767ec631c1",
+   "size": 3725
+  },
+  "cves_hi": {
+   "sha256": "64b752728e5a173e725c2158cfdd1b0d1818e14251678de24b3800fb05db61f0",
+   "size": 12136
+  },
+  "cvesml_hi": {
+   "sha256": "e1ec744c1be433504bf7d71803f083e4e5466e8f431ee3e2489d407c322bda35",
+   "size": 8749
+  },
+  "cves_es": {
+   "sha256": "59b04a2e579867b3af9b22a56e9f5af0b2e70b75ccd685d859af43a24df00b1e",
+   "size": 5947
+  },
+  "cvesml_es": {
+   "sha256": "b7094012f5e64501135a057b92ab8b0ec8556c8bfb6bfad3f5f91c029045401f",
+   "size": 4673
+  },
+  "cves_ar": {
+   "sha256": "8b57e9921fac1fa0ed7bbaad0ac68a2d40a8da0e7530cf75e1a2ad9a6df470f2",
+   "size": 7446
+  },
+  "cvesml_ar": {
+   "sha256": "a145b20e9eb59bff258f9c095485465803455308a3fbc062373e0af9b7ea41a7",
+   "size": 5749
+  },
+  "cves_fr": {
+   "sha256": "85dbfe9cdf9787844f0dbf4fcd3bb94f8269b220f5562b85a458c5de9e9c38a5",
+   "size": 6340
+  },
+  "cvesml_fr": {
+   "sha256": "53832f443c500b8a8612eb2791f0ec1c9c5cd90e0cd74dace9226b4c4cb5c6df",
+   "size": 4985
+  },
+  "cves_pt": {
+   "sha256": "74f0cb1c574a7319ab1027323d450f21971f659143cb7a635579f39162175509",
+   "size": 5866
+  },
+  "cvesml_pt": {
+   "sha256": "5efdd31af817e13f6f5f3ba80273b8b0220488f2ca89fcdb3b807f8822af45af",
+   "size": 4553
+  },
+  "cves_id": {
+   "sha256": "b176e7fdbddacf995088cc1525a5abb672831b5c41106b737e69fdd55596040d",
+   "size": 5573
+  },
+  "cvesml_id": {
+   "sha256": "df7e4d5675b9a8b9e62c6f7b4fbc88774db653f5b0f2e27fad1667b0e91317e9",
+   "size": 4328
+  },
+  "cves_sw": {
+   "sha256": "ab6507725abdfb0c951c9efa6bca2ee609bb2e7c158aad32c5cfb8e39667c369",
+   "size": 5787
+  },
+  "cvesml_sw": {
+   "sha256": "9b50883cf1ea89fe6d670ca56e8ce2683ae83a53eee2db44de0f0d5718d9c6ca",
+   "size": 4667
+  },
+  "cves_de": {
+   "sha256": "b9e4ddfc3cf4e01d80f76c621fd4f76ec0767fcc1e6e53e3f3f8d4720a1bb705",
+   "size": 6072
+  },
+  "cvesml_de": {
+   "sha256": "b3d1138d1755df0abcd3a6fc7ea320071f27a00a61d7a73db43015ddd93a0797",
+   "size": 4737
+  },
+  "cves_it": {
+   "sha256": "04620b1b5e350aa46aa9f27a20656483e525a919878b64a22a2ecdcd98990ced",
+   "size": 6058
+  },
+  "cvesml_it": {
+   "sha256": "62215bd213172a82ceb6729263e7227025fd88bf41819cb45a1fa3be0f6aa87c",
+   "size": 4695
+  },
+  "cves_ko": {
+   "sha256": "e5a48283819db668d986cac56539578e8585f1f61d5393e9e88516c109754a23",
+   "size": 6048
+  },
+  "cvesml_ko": {
+   "sha256": "7e3ad776bfb2d022e2b4585f512dc9b2a2a497959ebe75ef1be4f8a25a517b2f",
+   "size": 4759
+  },
+  "cves_nl": {
+   "sha256": "de685c09e85da43d546747d3aa54cd446b5d9ddde34309131182d64be66aa58a",
+   "size": 6000
+  },
+  "cvesml_nl": {
+   "sha256": "ed0c1866fa9198a347257b786543c2f04cf3153ac5928d18e46765b724eddc09",
+   "size": 4545
+  },
+  "cves_ru": {
+   "sha256": "6b82d3ac251dce84bb37d4f1e6a2d7116c0469f145a16f31be04545014d7628e",
+   "size": 9975
+  },
+  "cvesml_ru": {
+   "sha256": "898616ad92f56798ff1ed3601ed2b632abe5315757cd9c5069aad7d66e0b7c5e",
+   "size": 7471
+  },
+  "cves_ja": {
+   "sha256": "373acf847e5129f607d1576080f21d4affab6381823ae204825af8e23d444637",
+   "size": 6866
+  },
+  "cvesml_ja": {
+   "sha256": "cb4654c5f05cdd94a02d26007c0a9eed486ec663f24248cf4734cc4c4240d260",
+   "size": 5392
   }
  }
 }
